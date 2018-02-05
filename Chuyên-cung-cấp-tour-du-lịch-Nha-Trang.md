@@ -19,7 +19,7 @@ Với chúng tôi sự hài lòng của khách hàng đặt lên trên hết nê
 Hướng dẫn viên năng động, nhiệt tình, luôn biết cách làm cho kỳ nghỉ của bạn trở nên đáng nhớ hơn bao giờ hết.
 Giá tour không tăng vào các ngày lễ.
 Làm sao để đặt tour hoặc tham khảo các tour du lịch Nha Trang của Let's Fly Travel?
-Để tham khảo và đặt tour qua trang chủ [https://letsflytravel.vn/](https://letsflytravel.vn/) hoặc tổng đài 190..63.63.32.
+Để tham khảo và đặt tour qua trang chủ hoặc tổng đài 190..63.63.32.
 Thông tin về công ty:
 CÔNG TY TNHH THƯƠNG MẠI VÀ DU LỊCH LET’S FLY TRAVEL
 Địa chỉ: 172/14/4 đường Bạch Đăng, thành phố Nha Trang, Khánh Hoà.
